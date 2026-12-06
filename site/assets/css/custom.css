@@ -149,3 +149,17 @@ footer.fixed-bottom a:hover {
 }
 /* project logos that carry their own background (favicons): no extra frame */
 .project-card__icon--brand{padding:6px;background:none;border-radius:0}
+
+/* projects page: featured block and collapsible rest */
+.projects-heading{font-size:1.1rem;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:600;letter-spacing:0;margin:.5rem 0 0 0}
+.more-projects{margin-top:1rem;border-top:1px solid rgba(127,127,127,0.15)}
+.more-projects>summary{cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;color:#3fb950}
+.more-projects>summary::-webkit-details-marker{display:none}
+.more-projects>summary::before{content:"+ "}
+.more-projects[open]>summary::before{content:"\2212 "}
+.more-projects[open]>summary{margin-bottom:0}
+.project-card__figure{margin:.25rem 0 .9rem 0}
+.project-card__figure img{display:block;width:100%;max-width:560px;border-radius:8px;border:1px solid rgba(127,127,127,0.25);background:#fff}
+.project-card__figure figcaption{margin-top:.4rem;font-size:.75rem;opacity:.7;max-width:560px}
+.project-card__icon--photo{padding:0;background:none;object-fit:cover;border:1px solid rgba(127,127,127,0.25)}
+.project-card__figure img{aspect-ratio:5/2;object-fit:cover}
